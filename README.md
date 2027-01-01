@@ -108,3 +108,9 @@ git clone https://github.com/linjingchen48-max/oss-factory-skill ~/.claude/skill
 ```
 
 Codex、Cursor 的安装方式见 [INSTALL.md](INSTALL.md)。不需要 API Key，也不会扩大权限。
+
+## Package checks / 安装包检查
+
+Run `python tests/verify_package.py` from the repository root for file integrity and local links. See [INSTALL.md](INSTALL.md) for separate host checks.
+
+在根目录运行以上命令可验证文件完整性和本地链接。宿主实际加载与调用需按安装文档单独验证。
