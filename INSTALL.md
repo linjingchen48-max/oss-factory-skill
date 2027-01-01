@@ -65,3 +65,9 @@ Copy-Item -LiteralPath $skillSource -Destination $skillTarget -Recurse
 本包已获 MIT 授权，版权为 VonEis。人工上传仍需复查敏感信息和文件清单；
 发布流程见 [PUBLISH.md](PUBLISH.md)。
 不要上传私有引擎、原始日志、`.env`、个人路径、测试数据库或鉴权信息。
+
+## 离线验收与宿主检查
+
+在仓库根目录运行 `python tests/verify_package.py`，核对文件摘要、技能名、简介和本地文档链接。Windows 检出时请用 `git -c core.autocrlf=false clone` 保留原始字节。
+
+分别在 Claude Code、Codex、Cursor 的全新会话中确认技能列表包含 oss-factory，再用 examples/ledger-request.md 中的需求测试。记录客户端版本、发现方式、实际运行和失败原因。静态校验不能证明宿主已加载或自动触发技能。
